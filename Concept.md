@@ -1,6 +1,6 @@
 # Mid/Side Processing
 
-Mid/Side processing decodes the information into two separate channels: mid and side. While the Mid channel includes all the information that apperas in both channels, side has the information that is panned to one of the channels only - in other words, that differs from one channel to another (Dory R., 2011).
+Mid/Side processing decodes the information into two separate channels: mid and side. While the Mid channel includes all the information equal in both channels, side has the information that is different between channels - in other words, all the sound panned to one side only (Dory R., 2011).
 
 Mid/Side channels separation can be useful in many situations. Vocals or kickdrums are usually panned centre: introducing a filter to only the mid channel can be a helpful tool to remove frequency content - as is done for Karaoke (original vocal removing) or Djing (Kick Drum removal) - with a smaller impact to the overall mix. 
 
