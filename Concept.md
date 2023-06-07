@@ -12,7 +12,7 @@ Although some of these effects require external capabilities (such as feedforwar
 
 3rd Order Lafrange interpolation is used in order to explore high-depth high-rate delay-time modulation without perceptible artefacts.
 
-# Bibliography:
+# Bibliography
 
 - B. Bartlett, ``A scientific explanation of phasing (flanging),'' Journal of the Audio Engineering Society, vol. 18, pp. 674-675, Jun 1970.
 - J. O. Smith, Introduction to Digital Filters with Audio Applications, http://ccrma.stanford.edu/~jos/filters/, Sept. 2007, online book.(Accessed: April 28, 2023). 
