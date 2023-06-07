@@ -1,5 +1,3 @@
-# Guide
-
 ### Input and Output Selection (i & o)
 
 Input selection ("i" on GUI) allows for:
