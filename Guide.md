@@ -1,4 +1,4 @@
-### Input and Output Selection (i & o)
+# Input and Output Selection (i & o)
 
 Input selection ("i" on GUI) allows for:
  - Stereo: Encode an Stereo Track for Mid/Side processing.
@@ -14,7 +14,7 @@ Input selection ("i" on GUI) allows for:
 
 Decode to Mid/Side and add an extra M/S Echo-ttage (with Mid/Side input encoding) to daisy-chain variable delays!
 
-### Stereo Widening
+# Stereo Widening
 
 Mixes the mid and side signals:
  - at the centre, mid and side are equally audible
@@ -23,22 +23,22 @@ Mixes the mid and side signals:
  
 Note that when Mid/Side output is chosen, stereo widening will act as a panning fader.
 
-### Filter
+# Filter
 
 A simple state variable filter with low-pass, band-pass and high-pass capabilities.
 Resonance is kept low to avoid clipping.
 
 - "f" changes the filter's centre frequency
 - The comboBox chooses the filter type.
-- The vertical slider assings a resonance value.
+- The vertical slider assigns a resonance value.
 
-### Delay 
+# Delay 
 
 - "fx" modifies the amount of dry and wet signal. The dials' left limit is completely dry, right limit is wet.
 - "t" changes the amount of delay in samples. Dials' left limit is 0, while dial's right limit is 2000 samples.
 - "fb" changes the amount of previous delay fed back into the signal (feedback). max limit is 0.7 of the signal to avoid infinite loop.
 
-### LFO Section
+# LFO Section
 
 The LFO section defines an LFO that varies the 
 
