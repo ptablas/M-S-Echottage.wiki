@@ -1,5 +1,0 @@
-The M/S Echo-ttage is a combination on the concepts of Mid/Side processing along with the variable-delay-time sound effects concept - where several sound effects share the characteristic of having a delay with modulation on its time (or buffer length).
-
-This project started as part of a coursework for a module called "Advanced Audio Processing" - a combination of DSP, C++ and the JUCE library - during my honours year at Glasgow Caledonian University. Although the submitted result was somewhat clumsy and showed some audible artefacts, the given feedback allowed me to get rid of all of them. After that, I proceeded to create an oscillator class: Osc - although the main reason to do this was to free up some space in the proccesBlock by encapsulating LFO processing within a class, it very quickly expanded to exceed the possibilities given by the programmed interface: namely, the inclusion of additional waveform functions and Sample & Hold capabilities. As discussed in the "Further Work" section of this Wiki, this project will be the seeds of a more advanced delay-based plugin.
-
-Please feel free to use, download or comment on this code :)
